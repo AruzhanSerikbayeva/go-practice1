@@ -1,0 +1,17 @@
+# Binaries
+*.exe
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Build folders
+/bin/
+/pkg/
+/vendor/
+
+# Editor
+.vscode/
+.idea/
+*.log
